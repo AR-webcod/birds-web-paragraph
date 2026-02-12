@@ -1,0 +1,43 @@
+body{
+  font-family: Georgia, "Times New Roman", serif;
+  background:#ffffff;
+}
+
+.box{
+  width:800px;
+  margin:30px auto;
+  line-height:1.6;
+}
+
+/* Main Heading */
+h1{
+  color:#2b6cb0;
+  margin-bottom:5px;
+}
+
+/* Tagline */
+h3{
+  color:#6b7280;
+  font-size:14px;
+  margin-top:0;
+}
+
+/* Sub Heading */
+h2{
+  color:#2b6cb0;
+  margin-top:25px;
+}
+
+/* Paragraphs */
+p{
+  color:#333;
+  font-size:15px;
+}
+
+/* Author */
+.author{
+  text-align:right;
+  font-style:italic;
+  font-size:14px;
+  color:#555;
+}
